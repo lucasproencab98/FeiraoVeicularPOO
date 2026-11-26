@@ -1,0 +1,16 @@
+# Arquivos compilados
+*.class
+bin/
+build/
+dist/
+target/
+
+# Configurações privadas do NetBeans
+nbproject/private/
+
+# Arquivos de dados
+*.dat
+
+# Arquivos temporários
+*.log
+*.tmp
