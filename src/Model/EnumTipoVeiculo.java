@@ -1,0 +1,6 @@
+package Model;
+
+//ENUM JÁ IMPLEMENTA A INTERFACE SERIALIZABLE EXPLICITAMENTE
+public enum EnumTipoVeiculo {
+    CARRO, MOTO;
+}
